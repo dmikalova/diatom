@@ -1,8 +1,5 @@
 # diatom
 
-> **Archived.** Threads in [paseo](https://github.com/dmikalova/paseo) replace
-> diatom. Nobody maintains this repository.
-
 A harness that runs coding agents continuously through a priority queue of work
 while a human reviews their commits asynchronously and streams corrections back
 in. The design is in [`docs/adr/`](docs/adr/) and the vocabulary in
